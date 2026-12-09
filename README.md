@@ -25,7 +25,7 @@ Desarrollador FullStack con 4 años de experiencia en el diseño, desarrollo e i
 |---|---|---|
 | Superior Hats | Plataforma de comercio electrónico orientada a catálogo, experiencia de compra optimizada y gestión de inventario en flujo digital. | [Visitar](https://github.com/feliperivasdev/Superior-Hats) |
 | Hatmakers Corner | Blog técnico/editorial con enfoque en contenido estructurado, publicación dinámica y rendimiento web. | [Visitar](https://github.com/feliperivasdev/Hatmakers-Corner) |
-| Ofrece | Buscador de contratos públicos de SECOP II con convocatorias vigentes en Colombia en tiempo real. Permite filtrar por departamento, modalidad o cuantía para encontrar oportunidades de contratación para tu empresa. | [Visitar](https://ofrece.co/) |
+| iAdjudícamelo | Proyecto de contratación pública en desarrollo activo. Participo activamente en su desarrollo; no soy su desarrollador original. | [Visitar](https://iadjudicamelo.com/) |
 | Intiqara | Solución de comercio electrónico con arquitectura FullStack para operaciones comerciales y escalabilidad de producto. | [Visitar](https://github.com/feliperivasdev/Intiqara) |
 | SISDocumental | Sistema de gestión documental para organización, trazabilidad y administración centralizada de archivos. | [Visitar](https://github.com/feliperivasdev/SISDocumental) |
 | Monstrico Verde | Juego interactivo para clasificación de residuos sólidos, diseñado para aprendizaje y concientización ambiental. | [Visitar](https://github.com/feliperivasdev/Monstrico-verde-clasificador) |
@@ -61,7 +61,7 @@ FullStack Developer with 4 years of experience delivering high-impact web soluti
 |---|---|---|
 | Superior Hats | Digital commerce platform focused on product catalog management, optimized checkout flow, and inventory operations. | [Visit](https://github.com/feliperivasdev/Superior-Hats) |
 | Hatmakers Corner | Technical/editorial blog with structured publishing workflows and performance-oriented content delivery. | [Visit](https://github.com/feliperivasdev/Hatmakers-Corner) |
-| Ofrece | Real-time search for current SECOP II public procurement opportunities in Colombia, with filters for department, procurement method, and contract value. | [Visit](https://ofrece.co/) |
+| iAdjudícamelo | Public procurement project in active development. I am actively contributing to its development; I am not its original developer. | [Visit](https://iadjudicamelo.com/) |
 | Intiqara | FullStack digital commerce solution designed for commercial operations and scalable business growth. | [Visit](https://github.com/feliperivasdev/Intiqara) |
 | SISDocumental | Document management system for centralized file administration, organization, and traceable records lifecycle. | [Visit](https://github.com/feliperivasdev/SISDocumental) |
 | Monstrico Verde | Interactive game for solid-waste classification, designed to promote environmental awareness through engagement. | [Visit](https://github.com/feliperivasdev/Monstrico-verde-clasificador) |
